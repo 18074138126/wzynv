@@ -1,0 +1,13 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
+# .gitignore
+.env
+*.pyc
+__pycache__/
+instance/
+*.log
+*.sqlite3
+email_mock.log
+venv/
+.env.local
+.env.*.local
